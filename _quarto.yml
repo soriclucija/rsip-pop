@@ -16,7 +16,7 @@ book:
     - part: "Process"
       chapters:
         - proposal.qmd
-        #- introduction.qmd
+        - introduction.qmd
         #- methods.qmd
         #- results.qmd
         #- discussion.qmd
@@ -24,7 +24,7 @@ book:
     #- materials.qmd
     - contact.qmd
     - faq.qmd
-  page-footer: "by Lucija Sorić &copy; Tilburg University<br>last updated 26/11/22"
+  page-footer: "by Lucija Sorić &copy; Tilburg University<br>last updated 26/12/08"
 
 bibliography: references.bib
 csl: apa.csl

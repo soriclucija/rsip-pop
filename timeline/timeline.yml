@@ -119,13 +119,13 @@ rows:
 
   - gap: true   # empty spacer row
 
-  - label: Peer feedback
+  - label: Peer evaluation
     type: task
     blocks:
-      - from: 2027-01-25
-        until: 2027-01-29
-        title: Peer feedback
-        info: TBD.
+      - from: 2027-02-08
+        until: 2027-02-12
+        title: Peer evaluation of group process
+        info: See information <a href='https://tilburguniversity.instructure.com/courses/23554/files/4624430?module_item_id=1095547' target='_blank'>here</a>.
 
   - label: Presentation
     type: task
