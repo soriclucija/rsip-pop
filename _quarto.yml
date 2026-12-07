@@ -1,6 +1,5 @@
 project:
   type: book
-  output-dir: docs
   resources:
     - timeline/timeline.yml
     - timeline/timeline.js
