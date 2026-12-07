@@ -92,8 +92,6 @@ How do I write a good hypothesis?
 :::
 
 ::: card-body
-You start with a **hook of sorts** followed by a general **topic introduction**. This topic introduction is put into context through a **literature review** where you show what we know now, what we could know, and why this matters. Finally, you **show how your work helps us know more**.
-
 An expectation (or a hypothesis) needs to be *specific* - it is not enough to state you expect something to be different.
 
 Example of a **bad** expectation:
