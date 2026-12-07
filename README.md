@@ -32,7 +32,7 @@ Build the site:
 quarto render
 ```
 
-The output is written to `docs/`, which GitHub Pages serves from the `main` branch.
+Publish with quarto publish gh-pages, which renders the site and pushes it to the gh-pages branch.
 
 ### Schedule
 
