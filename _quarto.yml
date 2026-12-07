@@ -36,8 +36,6 @@ format:
       dark: [darkly, custom-dark.scss]
     css: timeline/timeline.css
     include-after-body: toggle-move.html
-  pdf:
-    documentclass: scrreprt
 
 editor: visual
 
